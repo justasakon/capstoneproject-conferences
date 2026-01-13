@@ -8,8 +8,24 @@
 </head>
 <body>
     <!---mobile section-->
-    <header>
+    <header class="site-header" >
+        <div class="nav_banner" role="banner">
+            <div class="icon_banner" id="icon">
+               <ul>
+                
+                    <li><a href="../"><img src="assets/images/facebookicon.svg" alt=""></a></li>
+                <li><a href="../"><img src="image/images (1)/images/twitter.svg" alt=""></a></li>
+              <li><a href="../">English</a></li>
+                <li><a href="../">MyPage</a></li>
+              <li><a href="../">LogOut</a></li>
+                
+               </ul>
+            </div>
+        </div>
+        </header>
+
         <nav>
+            
             <div class="mobile_menu" id="mobile_menu">
                 <p></p>
                 <p></p>
@@ -39,7 +55,7 @@
         <section class="home">
             <div class="hero">
                 <p>"HELLO! SHARING WORLD"</p>
-            <h1>CREATIVE COMMONS GLOBAL SUMMIT 2015</h1>
+            <h1>CREATIVE COMMONS GLOBAL SUMMIT <br> 2015</h1>
             </div>
             
             <div class="subtheme">
@@ -97,13 +113,13 @@
                     <button>SEE THE WHOLE PROGRAM</button>
                 </div>
         </section>
-        <section class="speaker">
-            <div class="speaker_title">
+        <section class="speaker" id="speaker">
+            <div class="speaker_title" id="speaker_title">
             <h2>Featured Speakers</h2>
             <p></p>
             </div>
 
-            <div class="Speaker_cards">
+            <div class="Speaker_cards" id="speaker_cards">
                 <div class="speaker_card">
                     <img src="image/images (1)/images/actor2.jpg" alt="">
                     <div class="speaker_description">
@@ -127,8 +143,9 @@
                 </div>
                 
             </div>
-            <div class="speaker_button">
-                <button>
+             </div>
+            <div class="speaker_button" id="speaker_button">
+                <button id="toggle_speakers_btn">
                     <span>MORE </span>
                 <img src="https://cdn-icons-png.flaticon.com/128/10927/10927659.png" alt="">
                 </button>
@@ -136,6 +153,7 @@
             </section>
 
     </main>
+    <script src="./assets/js/script.js"></script>
 
 
 </body>
