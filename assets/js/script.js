@@ -12,13 +12,13 @@ if (mobileMenu) {
 
 // speakers data
 const speakers = [
-   {
+  {
     image: 'image/images (1)/images/actor1.jpg',
     name: 'Yochai Benkler',
     profession: 'Berkman Professor of Entrepreneurial Legal Studies at Harvard Law School',
     description: 'Benkler studies commons-based peer production, and published his seminal book, The Wealth of Networks in 2006',
   },
-   {
+  {
     image: 'image/images (1)/images/actor2.jpg',
     name: 'SohYeong Noh',
     profession: 'Director of Art Centre Nabi and a board member of CC Korea',
@@ -109,6 +109,13 @@ function insertSpeakerCards(isCompact = true) {
 
   // manage toggle only for compact (mobile/tablet) view
   let toggle = document.getElementById('toggle_speakers_btn');
+
+  function showExtras(show) {
+    const extras = container.querySelectorAll('.extra-speaker');
+    extras.forEach((el) => { el.style.display = show ? '' : 'none'; });
+    if (toggle) toggle.textContent = show ? 'Less' : 'More';
+  }
+
   if (isCompact) {
     if (!toggle) {
       toggle = document.createElement('button');
@@ -117,12 +124,6 @@ function insertSpeakerCards(isCompact = true) {
       toggle.type = 'button';
       toggle.textContent = 'More';
       container.parentNode.insertBefore(toggle, container.nextSibling);
-    }
-
-    function showExtras(show) {
-      const extras = container.querySelectorAll('.extra-speaker');
-      extras.forEach((el) => { el.style.display = show ? '' : 'none'; });
-      toggle.textContent = show ? 'Less' : 'More';
     }
 
     // ensure we don't attach duplicate listeners
